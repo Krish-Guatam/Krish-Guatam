@@ -18,7 +18,7 @@ A full-stack developer and product builder with a passion for exploring new tech
 
 ## 🚀 Featured Projects
 
-### 🧠 [BiScript – AI Powered coding teaching platform]([https://biscript.vercel.app])
+### 🧠 [BiScript – AI Powered coding teaching platform](https://biscript.vercel.app)
 > 
 
 - 💻 Supports live code execution across multiple languages via Piston API.
