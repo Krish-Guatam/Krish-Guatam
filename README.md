@@ -1,20 +1,16 @@
 <!-- Header Section -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&text=Naveen%20Beniwal&fontAlign=50&fontAlignY=40&fontSize=45&desc=Full%20Stack%20Developer%20%7C%20AI%20SaaS%20Builder%20%7&descAlign=50&descAlignY=60" alt="Header" />
+  
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:1a1a2e,100:0f0f23&height=200&section=header&text=Krish%20Gautam&fontSize=50&fontColor=eaeaea&fontAlignY=45&desc=Full%20Stack%20Developer%20|%20AI%20Enthusiast&descSize=16&descAlignY=68&descColor=a0a0a0" />
+  
 </div>
-
-<h2 align="center">🚀 Building Fast, Scalable, AI-Powered Web Products</h2>
 
 ---
 
 ## 👋 About Me
 
-I'm **Krish Gautam**, a full-stack developer and product builder pursuing B.Tech in Computer Science at **NIT Kurukshetra (2023–2027)**. I enjoy transforming raw ideas into live, scalable platforms with real-world impact.
-
-- 🧠 **Founder @ CVInsight** – Launched an AI-powered SaaS product reaching 40,000+ visitors, 1500+ users, and 70+ paid customers.
-- 🏫 **Developer @ Campus Placement Portal** – Built a production-grade recruitment system, now under review by NIT Kurukshetra for official use.
-- 💬 Worked on real-time collaboration apps, microservices, media sharing, and document intelligence pipelines.
-- 💡 Always learning and exploring opportunities for impactful remote internships and product collaborations.
+Hi, I’m Krish Gautam 👋
+A full-stack developer and product builder with a passion for exploring new technologies. Currently pursuing B.Tech in Civil Engineering at NIT Kurukshetra (2024–2028), but my true love lies in coding and building impactful projects.
 
 📫 [Email](mailto:krishprvt@gmail.com) • [LinkedIn](https://www.linkedin.com/in/krish-gautam-4662b7334)
 
@@ -23,21 +19,17 @@ I'm **Krish Gautam**, a full-stack developer and product builder pursuing B.Tech
 ## 🚀 Featured Projects
 
 ### 🧠 [BiScript – AI Powered coding teaching platform]([https://biscript.vercel.app])
-> SaaS platform for resume analysis, AI feedback, document summarization & career guidance
+> 
 
-- 📈 Achieved **20,000+ visitors**, **70,000+ page views**, **1500+ users**, and **70+ paid users**.
-- 🧠 Built a **multi-provider AI infrastructure** with intelligent fallbacks for consistent analysis and performance.
+- 💻 Supports live code execution across multiple languages via Piston API.
+- 🔤 Supports multiple programming languages for versatile learning and practice.
+- 📚 Offers lecture-wise structured learning for step-by-step coding mastery.
+- 🎮 Gamification & challenges: Solve problems solo or compete with friends to level up skills.
 - 🔐 Implemented custom authentication (JWT + OAuth), bot protection, honeypots, and rate limiting.
-- 🛠️ Tech Stack: TypeScript, React, Node.js, MongoDB, Appwrite, Docker
+- 🛠️ Tech Stack: JypeScript, React, Node.js, Supabase, Piston, Docker
 
 ---
 
-
-
----
-
-
----
 
 ## 🧠 Core Skills
 
@@ -51,9 +43,6 @@ I'm **Krish Gautam**, a full-stack developer and product builder pursuing B.Tech
 
 ---
 
-
-
----
 
 ## 🌐 Socials
 
@@ -127,7 +116,3 @@ I'm **Krish Gautam**, a full-stack developer and product builder pursuing B.Tech
 
 ---
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Naveen-Beniwal&label=Profile%20Views&color=brightgreen&style=flat-square" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=footer" />
-</div>
