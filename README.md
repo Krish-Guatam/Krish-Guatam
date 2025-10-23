@@ -96,16 +96,16 @@ A full-stack developer and product builder with a passion for exploring new tech
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats-fawn-eight-31.vercel.app/api?username=Naveen-Beniwal&count_private=true&include_all_commits=true&theme=aura)
-![](https://github-readme-streak-stats.herokuapp.com/?user=Naveen-Beniwal&theme=aura)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Naveen-Beniwal&theme=aura&layout=compact)
+![](https://github-readme-stats-fawn-eight-31.vercel.app/api?username=Krish-Gautam&count_private=true&include_all_commits=true&theme=aura)
+![](https://github-readme-streak-stats.herokuapp.com/?user=Krish-Gautam&theme=aura)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Krish-Gautam&theme=aura&layout=compact)
 
 ---
 
 ## 🏅 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Naveen-Beniwal&theme=juicyfresh&no-frame=true&no-bg=true&column=7" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Krish-Gautam&theme=juicyfresh&no-frame=true&no-bg=true&column=7" />
 </div>
 
 ---
